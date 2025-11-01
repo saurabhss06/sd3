@@ -15,7 +15,7 @@ const Footer = () => {
           <div className="space-y-4 animate-fade-in">
             <div className="flex items-center space-x-2 group">
               <img 
-                src="/logo.svg" 
+                src="/logo-new.png" 
                 alt="shreejadigitech" 
                 className="h-12 w-auto transform group-hover:scale-105 transition-all duration-300"
               />
