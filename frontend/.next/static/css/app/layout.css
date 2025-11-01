@@ -3587,6 +3587,10 @@ html {
     display: none;
   }
 
+  .md\:h-14{
+    height: 3.5rem;
+  }
+
   .md\:w-\[var\(--radix-navigation-menu-viewport-width\)\]{
     width: var(--radix-navigation-menu-viewport-width);
   }

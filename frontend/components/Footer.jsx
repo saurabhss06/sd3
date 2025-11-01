@@ -17,7 +17,7 @@ const Footer = () => {
               <img 
                 src="/logo.png" 
                 alt="shreejadigitech" 
-                className="h-10 w-auto transform group-hover:scale-105 transition-all duration-300"
+                className="h-12 w-auto transform group-hover:scale-105 transition-all duration-300"
               />
             </div>
             <p className="text-sm">
