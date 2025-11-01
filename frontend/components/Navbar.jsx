@@ -38,10 +38,11 @@ const Navbar = () => {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2 group animate-fade-in">
-            <div className="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center transform group-hover:scale-110 group-hover:rotate-3 transition-all duration-300 shadow-lg">
-              <span className="text-white font-bold text-xl">S</span>
-            </div>
-            <span className="font-heading font-bold text-xl text-primary dark:text-white hidden sm:inline group-hover:text-secondary transition-colors duration-300">Shreeja Digital</span>
+            <img 
+              src="/logo.png" 
+              alt="shreejadigitech" 
+              className="h-10 w-auto transform group-hover:scale-105 transition-all duration-300"
+            />
           </Link>
 
           {/* Desktop Navigation */}
