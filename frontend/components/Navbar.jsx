@@ -39,7 +39,7 @@ const Navbar = () => {
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2 group animate-fade-in">
             <img 
-              src="/logo.png" 
+              src="/logo.svg" 
               alt="shreejadigitech" 
               className="h-12 md:h-14 w-auto transform group-hover:scale-105 transition-all duration-300"
             />
