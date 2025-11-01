@@ -41,7 +41,7 @@ const Navbar = () => {
             <img 
               src="/logo.png" 
               alt="shreejadigitech" 
-              className="h-10 w-auto transform group-hover:scale-105 transition-all duration-300"
+              className="h-12 md:h-14 w-auto transform group-hover:scale-105 transition-all duration-300"
             />
           </Link>
 
